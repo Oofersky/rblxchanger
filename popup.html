@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RobloxChanger</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <aside id="sidebar" class="sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-icon-wrap">
+        <img src="icon.png" alt="" class="brand-icon">
+      </div>
+      <div class="brand-text">
+        <h1>RobloxChanger</h1>
+        <span class="brand-badge" data-i18n="beta">Beta</span>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav" data-i18n-aria="navSections" aria-label="Extension sections">
+      <div class="menu-group active-group" data-group="global">
+        <span class="menu-group-label" data-i18n="navGlobal">Global</span>
+        <ul class="menu">
+          <li id="home-tab" class="menu-item active">
+            <span class="menu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9.5 12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"/></svg>
+            </span>
+            <span class="menu-label" data-i18n="navOverview">Overview</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-group="economy">
+        <span class="menu-group-label" data-i18n="navEconomy">Economy</span>
+        <ul class="menu">
+          <li id="robux-settings-tab" class="menu-item">
+            <span class="menu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
+            </span>
+            <span class="menu-label" data-i18n="navRobux">Robux</span>
+          </li>
+          <li id="promo-codes-tab" class="menu-item">
+            <span class="menu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12v8H4V12"/><path d="M22 7H2v5h20V7z"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 1 1 0-5C10 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 1 0 0-5C14 2 12 7 12 7z"/></svg>
+            </span>
+            <span class="menu-label" data-i18n="navPromoCodes">Promo Codes</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-group="profile">
+        <span class="menu-group-label" data-i18n="navProfile">Profile</span>
+        <ul class="menu">
+          <li id="user-settings-tab" class="menu-item">
+            <span class="menu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </span>
+            <span class="menu-label" data-i18n="navBadges">Badges</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-group="visuals">
+        <span class="menu-group-label" data-i18n="navVisuals">Visuals</span>
+        <ul class="menu">
+          <li id="fake-ban-tab" class="menu-item">
+            <span class="menu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m8 8 8 8M16 8l-8 8"/></svg>
+            </span>
+            <span class="menu-label" data-i18n="navFakeBan">Fake Ban</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="menu-group" data-group="misc">
+        <span class="menu-group-label" data-i18n="navMisc">Misc</span>
+        <ul class="menu">
+          <li id="feedback-tab" class="menu-item">
+            <span class="menu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg>
+            </span>
+            <span class="menu-label" data-i18n="navFeedback">Feedback</span>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <footer class="sidebar-footer">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-locale="en">EN</button>
+        <button type="button" class="lang-btn" data-locale="ru">RU</button>
+      </div>
+      <div class="sidebar-social">
+        <a href="https://discord.gg/p4y7b83tTR" target="_blank" rel="noopener noreferrer" class="sidebar-social-link" title="Discord">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.32 4.37a19.8 19.8 0 0 0-4.93-1.52.07.07 0 0 0-.08.04c-.21.38-.44.87-.61 1.25a18.27 18.27 0 0 0-5.49 0 12.64 12.64 0 0 0-.62-1.25.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.93 1.52.07.07 0 0 0-.03.03C2.12 7.87 1.44 11.28 1.73 14.67a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 5.99 3.03.08.08 0 0 0 .09-.03c.46-.63.87-1.3 1.22-2a.08.08 0 0 0-.04-.11 13.1 13.1 0 0 1-1.87-.89.08.08 0 0 1-.01-.13c.13-.09.25-.2.37-.29a.08.08 0 0 1 .08-.01c3.93 1.79 8.18 1.79 12.06 0a.08.08 0 0 1 .08.01c.12.1.24.2.37.29a.08.08 0 0 1-.01.13c-.6.35-1.22.65-1.87.89a.08.08 0 0 0-.04.11c.36.7.77 1.37 1.22 2a.08.08 0 0 0 .09.03 19.84 19.84 0 0 0 6.01-3.03.08.08 0 0 0 .03-.06c.35-3.94-.6-7.33-2.53-10.27a.06.06 0 0 0-.03-.03zM8.02 12.86c-1.18 0-2.16-1.08-2.16-2.41 0-1.33.96-2.41 2.16-2.41 1.21 0 2.18 1.09 2.16 2.41 0 1.33-.96 2.41-2.16 2.41zm7.97 0c-1.18 0-2.16-1.08-2.16-2.41 0-1.33.96-2.41 2.16-2.41 1.21 0 2.18 1.09 2.16 2.41 0 1.33-.95 2.41-2.16 2.41z"/></svg>
+          <span>Discord</span>
+        </a>
+        <a href="https://www.youtube.com/@0ofersky" target="_blank" rel="noopener noreferrer" class="sidebar-social-link" title="YouTube">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
+          <span>YouTube</span>
+        </a>
+      </div>
+      <p><span data-i18n="footerBy">by</span> <a href="https://www.youtube.com/@0ofersky" target="_blank" rel="noopener noreferrer">Oofersky</a></p>
+    </footer>
+  </aside>
+
+  <div id="overlay"></div>
+
+  <main class="content">
+    <div class="content-inner">
+
+      <!-- Home -->
+      <div id="home" class="page active">
+        <header class="page-header">
+          <h2 data-i18n="overviewTitle">Overview</h2>
+          <p class="page-description" data-i18n="overviewDesc">All changes are local and visible only to you.</p>
+        </header>
+
+        <div id="warning-message" class="alert alert-warning">
+          <div class="alert-icon" aria-hidden="true">!</div>
+          <div class="alert-body">
+            <strong data-i18n="warningTitle">Local changes only</strong>
+            <p data-i18n="warningText">Nothing here affects Roblox servers or other players. Use for entertainment purposes only.</p>
+          </div>
+          <button id="close-warning" class="btn btn-ghost btn-sm" type="button" data-i18n="dismiss">Dismiss</button>
+        </div>
+
+        <section class="card changelog-card">
+          <div class="changelog-header">
+            <h3 class="card-title changelog-title" data-i18n="changelogTitle">Changelog</h3>
+            <span class="changelog-beta-badge" data-i18n="beta">Beta</span>
+          </div>
+          <p class="changelog-version" data-i18n="changelogVersion">v1.0 Beta</p>
+          <ul class="changelog-list">
+            <li data-i18n="changelogFeat1">Custom Robux balance in the navbar</li>
+            <li data-i18n="changelogFeat2">Promo code simulation on the /redeem page</li>
+            <li data-i18n="changelogFeat3">Verified and Roblox+ badges on profiles</li>
+            <li data-i18n="changelogFeat4">Fake ban screen — temporary ban or account deleted</li>
+            <li data-i18n="changelogFeat5">Custom ban reason, moderator note, and dates</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Robux Settings -->
+      <div id="robux-settings" class="page">
+        <header class="page-header">
+          <h2 data-i18n="robuxTitle">Robux Settings</h2>
+          <p class="page-description" data-i18n="robuxDesc">Value is always saved. Toggle controls only the navbar display.</p>
+        </header>
+
+        <section class="card">
+          <label class="toggle-row">
+            <span class="toggle-row-text">
+              <span class="toggle-row-label" data-i18n="robuxToggle">Show custom Robux in navbar</span>
+              <span class="toggle-row-hint" data-i18n="robuxToggleHint">When off, your real balance is shown</span>
+            </span>
+            <input type="checkbox" id="custom-robux-enabled" class="toggle-input" checked>
+            <span class="toggle-switch" aria-hidden="true"></span>
+          </label>
+
+          <div class="form-field">
+            <label class="form-label" for="robux-value" data-i18n="robuxAmount">Robux amount</label>
+            <input type="number" id="robux-value" class="form-control" data-i18n-placeholder="robuxPlaceholder" placeholder="e.g. 999999" min="0">
+          </div>
+
+          <button id="save-robux-settings" class="btn btn-primary btn-block" type="button" data-i18n="saveRobux">Save Robux</button>
+        </section>
+      </div>
+
+      <!-- Promo Codes -->
+      <div id="promo-codes" class="page">
+        <header class="page-header">
+          <h2 data-i18n="promoTitle">Promo Codes</h2>
+          <p class="page-description" data-i18n="promoDesc">Promo simulation requires custom Robux in navbar to be enabled.</p>
+        </header>
+
+        <section class="card">
+          <label class="toggle-row" id="promo-simulation-toggle">
+            <span class="toggle-row-text">
+              <span class="toggle-row-label" data-i18n="promoToggle">Enable promo simulation</span>
+              <span class="toggle-row-hint" data-i18n="promoToggleHint">Replaces /redeem page with custom codes</span>
+              <span id="promo-simulation-locked-hint" class="toggle-row-hint promo-locked-hint hidden" data-i18n="promoLockedHint">
+                Turn on custom Robux in navbar first
+              </span>
+            </span>
+            <input type="checkbox" id="promo-simulation-enabled" class="toggle-input">
+            <span class="toggle-switch" aria-hidden="true"></span>
+          </label>
+        </section>
+
+        <section class="card">
+          <h3 class="card-title" data-i18n="addCodeTitle">Add new code</h3>
+          <div class="promo-form">
+            <div class="form-row">
+              <div class="form-field">
+                <label class="form-label" for="promo-code-name" data-i18n="codeLabel">Code</label>
+                <input type="text" id="promo-code-name" class="form-control" placeholder="OOFERSKY" maxlength="50">
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="promo-code-robux" data-i18n="robuxLabel">Robux</label>
+                <input type="number" id="promo-code-robux" class="form-control" placeholder="100" min="1">
+              </div>
+            </div>
+            <button id="add-promo-code" class="btn btn-primary" type="button" data-i18n="addCodeBtn">Add Code</button>
+          </div>
+        </section>
+
+        <section class="card card-flush">
+          <h3 class="card-title card-title-padded" data-i18n="yourCodes">Your codes</h3>
+          <div class="promo-table-wrapper">
+            <table class="promo-table">
+              <thead>
+                <tr>
+                  <th data-i18n="tableCode">Code</th>
+                  <th data-i18n="tableRobux">Robux</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="promo-codes-list">
+                <tr class="promo-empty-row">
+                  <td colspan="3" data-i18n="noPromoCodes">No promo codes yet</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <!-- User Settings -->
+      <div id="user-settings" class="page">
+        <header class="page-header">
+          <h2 data-i18n="profileTitle">Profile Badges</h2>
+          <p class="page-description" data-i18n="profileDesc">Add Verified or Roblox+ badges to any profile page.</p>
+        </header>
+
+        <section class="card">
+          <div class="form-field">
+            <label class="form-label" for="user-id" data-i18n="userIdLabel">User ID</label>
+            <div class="input-group">
+              <input type="text" id="user-id" class="form-control" data-i18n-placeholder="userIdPlaceholder" placeholder="Enter Roblox User ID">
+              <button id="check-profile" class="btn btn-secondary" type="button" data-i18n="loadBtn">Load</button>
+            </div>
+          </div>
+
+          <div id="badge-settings-section" class="badge-settings-section" style="display: none;">
+            <p class="form-hint section-label" data-i18n="selectBadge">Select badge to display</p>
+            <div class="badge-options-container">
+              <label class="badge-option">
+                <input type="radio" id="verified-badge" name="badge-selection">
+                <div class="badge-content">
+                  <img src="icons/Verification_Badge.png" class="badge-icon" alt="">
+                  <span class="badge-label" data-i18n="verified">Verified</span>
+                </div>
+              </label>
+              <label class="badge-option">
+                <input type="radio" id="roblox-plus-badge" name="badge-selection">
+                <div class="badge-content">
+                  <img src="icons/rb_plus.png" class="badge-icon roblox-plus-icon" alt="">
+                  <span class="badge-label" data-i18n="robloxPlus">Roblox+</span>
+                </div>
+              </label>
+              <label class="badge-option">
+                <input type="radio" id="no-badges" name="badge-selection">
+                <div class="badge-content">
+                  <span class="no-badge-icon" aria-hidden="true">—</span>
+                  <span class="badge-label" data-i18n="noBadge">No badge</span>
+                </div>
+              </label>
+            </div>
+            <button id="save-badge-settings" class="btn btn-primary btn-block" type="button" data-i18n="saveBadges">Save Badges</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Fake Ban -->
+      <div id="fake-ban" class="page">
+        <header class="page-header">
+          <h2 data-i18n="fakeBanTitle">Fake Ban</h2>
+          <p class="page-description" data-i18n="fakeBanDesc">Show a local ban warning on any Roblox page. For entertainment only.</p>
+        </header>
+
+        <section class="card">
+          <label class="toggle-row">
+            <span class="toggle-row-text">
+              <span class="toggle-row-label" data-i18n="enableFakeBan">Enable fake ban screen</span>
+              <span class="toggle-row-hint" data-i18n="enableFakeBanHint">Blocks page content until dismissed paths</span>
+            </span>
+            <input type="checkbox" id="fake-ban-enabled" class="toggle-input">
+            <span class="toggle-switch" aria-hidden="true"></span>
+          </label>
+        </section>
+
+        <div id="fake-ban-settings" class="fake-ban-settings">
+          <section class="card">
+            <h3 class="card-title" data-i18n="banType">Ban type</h3>
+            <div class="fake-ban-type-group segment-control">
+              <label class="fake-ban-type-option segment-option">
+                <input type="radio" name="fake-ban-type" id="fake-ban-type-temporary" value="temporary" checked>
+                <span data-i18n="temporaryBan">Temporary ban</span>
+              </label>
+              <label class="fake-ban-type-option segment-option">
+                <input type="radio" name="fake-ban-type" id="fake-ban-type-deleted" value="deleted">
+                <span data-i18n="accountDeleted">Account deleted</span>
+              </label>
+            </div>
+          </section>
+
+          <section class="card">
+            <h3 class="card-title" data-i18n="details">Details</h3>
+            <div class="form-grid">
+              <label class="fake-ban-field form-field">
+                <span class="form-label" data-i18n="violationReason">Violation reason</span>
+                <select id="fake-ban-reason" class="form-control"></select>
+              </label>
+
+              <label class="fake-ban-field fake-ban-temporary-only form-field">
+                <span class="form-label" data-i18n="suspensionDuration">Suspension duration</span>
+                <select id="fake-ban-duration" class="form-control">
+                  <option value="1" data-i18n="duration1Day">1 Day</option>
+                  <option value="3" data-i18n="duration3Days">3 Days</option>
+                  <option value="7" selected data-i18n="duration7Days">7 Days</option>
+                  <option value="14" data-i18n="duration14Days">14 Days</option>
+                  <option value="183" data-i18n="duration6Months">6 Months</option>
+                  <option value="365" data-i18n="duration1Year">1 Year</option>
+                </select>
+              </label>
+
+              <label class="fake-ban-field form-field form-field-full">
+                <span class="form-label" data-i18n="moderatorNote">Moderator note</span>
+                <textarea id="fake-ban-note" class="form-control" rows="3" data-i18n-placeholder="notePlaceholder" placeholder="Shown in the ban dialog"></textarea>
+              </label>
+
+              <label class="toggle-row fake-ban-option-toggle form-field-full">
+                <span class="toggle-row-text">
+                  <span class="toggle-row-label" data-i18n="hideReviewed">Hide reviewed activity section</span>
+                </span>
+                <input type="checkbox" id="fake-ban-hide-reviewed-activity" class="toggle-input">
+                <span class="toggle-switch" aria-hidden="true"></span>
+              </label>
+            </div>
+          </section>
+
+          <section class="card">
+            <h3 class="card-title" data-i18n="dates">Dates</h3>
+            <div class="form-grid">
+              <label class="fake-ban-field form-field">
+                <span class="form-label" id="fake-ban-ban-date-label" data-i18n="banDate">Ban date</span>
+                <input type="datetime-local" id="fake-ban-ban-date" class="form-control">
+              </label>
+
+              <label class="fake-ban-field fake-ban-temporary-only form-field">
+                <span class="form-label" data-i18n="unbanDate">Unban date</span>
+                <input type="datetime-local" id="fake-ban-unban-date" class="form-control">
+              </label>
+
+              <label class="fake-ban-field form-field" id="fake-ban-review-date-field">
+                <span class="form-label" data-i18n="reviewDate">Review date (evidence)</span>
+                <input type="datetime-local" id="fake-ban-review-date" class="form-control">
+              </label>
+            </div>
+
+            <button id="save-fake-ban-settings" class="btn btn-primary btn-block" type="button" data-i18n="saveApply">Save &amp; Apply</button>
+          </section>
+        </div>
+      </div>
+
+      <!-- Feedback -->
+      <div id="feedback" class="page">
+        <header class="page-header">
+          <h2 data-i18n="feedbackTitle">Feedback</h2>
+          <p class="page-description" data-i18n="feedbackDesc">Found a bug or have a suggestion? We'd love to hear from you.</p>
+        </header>
+
+        <section class="card feedback-card">
+          <div class="feedback-illustration" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg>
+          </div>
+          <p data-i18n="feedbackText">Report issues, ideas, or general feedback through our Google Form.</p>
+          <a href="https://docs.google.com/forms/d/1pqPQ-bdjRUIK8W3JolZ-E0WE_4vm1EOt34ncdi8IUO0/preview" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" data-i18n="openForm">
+            Open Feedback Form
+          </a>
+        </section>
+
+        <section class="card social-card">
+          <h3 class="card-title" data-i18n="community">Community</h3>
+          <div class="social-links">
+            <a href="https://discord.gg/p4y7b83tTR" target="_blank" rel="noopener noreferrer" class="social-link social-link-discord">
+              <span class="social-link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M20.32 4.37a19.8 19.8 0 0 0-4.93-1.52.07.07 0 0 0-.08.04c-.21.38-.44.87-.61 1.25a18.27 18.27 0 0 0-5.49 0 12.64 12.64 0 0 0-.62-1.25.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.93 1.52.07.07 0 0 0-.03.03C2.12 7.87 1.44 11.28 1.73 14.67a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 5.99 3.03.08.08 0 0 0 .09-.03c.46-.63.87-1.3 1.22-2a.08.08 0 0 0-.04-.11 13.1 13.1 0 0 1-1.87-.89.08.08 0 0 1-.01-.13c.13-.09.25-.2.37-.29a.08.08 0 0 1 .08-.01c3.93 1.79 8.18 1.79 12.06 0a.08.08 0 0 1 .08.01c.12.1.24.2.37.29a.08.08 0 0 1-.01.13c-.6.35-1.22.65-1.87.89a.08.08 0 0 0-.04.11c.36.7.77 1.37 1.22 2a.08.08 0 0 0 .09.03 19.84 19.84 0 0 0 6.01-3.03.08.08 0 0 0 .03-.06c.35-3.94-.6-7.33-2.53-10.27a.06.06 0 0 0-.03-.03zM8.02 12.86c-1.18 0-2.16-1.08-2.16-2.41 0-1.33.96-2.41 2.16-2.41 1.21 0 2.18 1.09 2.16 2.41 0 1.33-.96 2.41-2.16 2.41zm7.97 0c-1.18 0-2.16-1.08-2.16-2.41 0-1.33.96-2.41 2.16-2.41 1.21 0 2.18 1.09 2.16 2.41 0 1.33-.95 2.41-2.16 2.41z"/></svg>
+              </span>
+              <span class="social-link-text">
+                <strong>Discord</strong>
+                <span data-i18n="joinDiscord">Join the server</span>
+              </span>
+            </a>
+            <a href="https://www.youtube.com/@0ofersky" target="_blank" rel="noopener noreferrer" class="social-link social-link-youtube">
+              <span class="social-link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.5 31.5 0 0 0 0 12a31.5 31.5 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.5 31.5 0 0 0 24 12a31.5 31.5 0 0 0-.5-5.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
+              </span>
+              <span class="social-link-text">
+                <strong>YouTube</strong>
+                <span>@0ofersky</span>
+              </span>
+            </a>
+          </div>
+        </section>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
