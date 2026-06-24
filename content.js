@@ -567,8 +567,7 @@ function ensureProfileBadgeStyles() {
       display: block;
     }
 
-    .rbx-changer-badge.icon-regular-roblox-plus,
-    .rbx-changer-badge.rbx-changer-roblox-plus-icon {
+    .rbx-changer-badge.icon-regular-roblox-plus {
       width: 28px;
       height: 28px;
       min-width: 28px;
@@ -768,7 +767,12 @@ function syncProfileBadge() {
       return;
     }
 
-    if (existingType === badgeType && existingBadge && existingBadge.isConnected) {
+    if (
+      existingType === badgeType &&
+      existingBadge &&
+      existingBadge.isConnected &&
+      !(badgeType === "robloxPlus" && existingBadge.tagName !== "SPAN")
+    ) {
       return;
     }
 
@@ -802,11 +806,12 @@ function createVerifiedBadge() {
 }
 
 function createRobloxPlusBadge() {
-  const robloxPlusIcon = document.createElement("img");
-  robloxPlusIcon.className = "rbx-changer-badge rbx-changer-roblox-plus-icon";
+  const robloxPlusIcon = document.createElement("span");
+  robloxPlusIcon.className =
+    "rbx-changer-badge grow-0 shrink-0 basis-auto icon icon-regular-roblox-plus size-[var(--icon-size-large)] content-system-contrast";
   robloxPlusIcon.setAttribute("data-rbx-changer-badge", "robloxPlus");
-  robloxPlusIcon.src = safeRuntimeGetURL("icons/rb_plus.png");
-  robloxPlusIcon.alt = "Roblox Plus subscriber";
+  robloxPlusIcon.setAttribute("role", "presentation");
+  robloxPlusIcon.setAttribute("aria-label", "Roblox Plus subscriber");
   robloxPlusIcon.title = "Roblox Plus subscriber";
   return robloxPlusIcon;
 }
